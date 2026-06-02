@@ -1,0 +1,10 @@
+=== SECURITY REPORT ===
+
+Generated On: 2026-06-02 08:35:56.525447
+
+Total Failed Attempts: 6
+
+IP: 192.168.1.10 | Failed Attempts: 3
+Suspicious IP detected: 192.168.1.10
+IP: 192.168.1.15 | Failed Attempts: 3
+Suspicious IP detected: 192.168.1.15
